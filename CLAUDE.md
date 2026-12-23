@@ -23,9 +23,27 @@ Where the maths is wrong:
 - 1.67 needs 60% to break even and 1.33 needs 75%, so 77% has little margin at the short end.
 - A 95-100% past hit rate over 20-25 games overstates the real chance. See the track record.
 
-### 2. @cashs.picks: "the NBA Method" (2:50)
+### 2. @cashs.picks: "the NBA Method" (2:50, watched via transcript)
 https://www.instagram.com/reel/DfDh98bsEKq/
-NOT WATCHED. Only the caption was readable; Instagram required a login for the video. Do not guess its content.
+
+A LIVE spread method, not a parlay or player-prop method:
+1. Note the closing spread at tip-off (his example: Knicks -4.5 v Pistons).
+2. Watch the live spread. Pistons led by 13 after Q1 and the live line became Pistons -4.5.
+3. Back the team the line has moved in favour of, i.e. the one now getting more points: Knicks +4.5.
+   He fires regardless of how that team is playing, because "basketball is a game of runs".
+
+His claims: 64.7% winners over 426 bets at -110 (1.91), but "not foolproof", don't go all in on one pick.
+The video ends by promoting his paid community.
+
+Cautions:
+- The record is his own claim, with no evidence shown. Break-even at 1.91 is 52.4%.
+- -4.5 to +4.5 is 9 points, not the 8 he says.
+- A better number than the close is not an edge by itself: the live line moved because points were scored.
+  Fair live spread, roughly = pregame spread x share of game left, adjusted for the current lead.
+  His example: 4.5 x 0.75 = 3.4, minus the 13 deficit = Knicks about +9.6. Only +4.5 was on offer.
+- So only consider it when the live number beats that rough fair number, after checking injuries and fouls.
+- Fits the older Linemaker rule: live hedge only when the pregame spread is 3 or less.
+- Needs the closing line, live score, time left and Paddy Power's live price. Paper-track it before staking.
 
 ## Method
 - Leg probability = season hit rate blended with hit rate against the 10 most similar defences, then a
